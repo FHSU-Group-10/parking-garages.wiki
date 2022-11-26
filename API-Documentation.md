@@ -1,5 +1,5 @@
 
-## Entering the garage
+## Entering a Garage
 
     /access/enter
 
@@ -42,7 +42,7 @@
                 body: { message: 'Reservation failed to update.' }
                 description: Reservation failed to persist its new state to the DB
 
-## Exiting the Garage
+## Exiting a Garage
 
     /access/exit
 
