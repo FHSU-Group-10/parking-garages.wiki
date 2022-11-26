@@ -1,12 +1,11 @@
-Access API documentation
 
-URL: /access
+## Entering the garage
 
-Entering the garage
+    /access/enter
 
-/access/enter
     POST
         Description: Enter the garage with an existing reservation. One of the following must be provided: reservationCode, or plateNumber and plateState
+
         Params:
             Number garageId - the garage ID number
             String plateNumber - Optional. A license plate number
@@ -43,9 +42,13 @@ Entering the garage
                 body: { message: 'Reservation failed to update.' }
                 description: Reservation failed to persist its new state to the DB
 
-/access/exit
+## Exiting the Garage
+
+    /access/exit
+
     POST
         Description: Exit the garage with an existing reservation. One of the following must be provided: reservationCode, or plateNumber and plateState
+
         Params:
             Number garageId - the garage ID number
             String plateNumber - Optional. A license plate number
